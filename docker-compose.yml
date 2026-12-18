@@ -11,6 +11,7 @@ services:
     cap_add:
       - SYS_PTRACE
       - SYS_ADMIN
+      - NET_ADMIN
     environment:
       - PUID=${PUID:-1000}
       - PGID=${PGID:-1000}
@@ -19,7 +20,7 @@ services:
       - TITLE=${TITLE:-Cloud Desktop}
       - CUSTOM_USER=${CUSTOM_USER:-Admin}
       - PASSWORD=${PASSWORD:-AltereSuaSenhaForte123!}
-      - LANG=${LANG:-pt_BR.UTF-8}
+      - LANG=pt_BR.UTF-8
       - LANGUAGE=${LANGUAGE:-pt_BR:pt}
       - START_DOCKER=false
       - SELKIES_PRINTING_ENABLED=false
